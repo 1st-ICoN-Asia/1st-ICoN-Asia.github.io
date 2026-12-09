@@ -37,6 +37,6 @@ body.forum-site .gallery-dialog figcaption{font-size:1rem;line-height:1.5;paddin
 body.forum-site .gallery-dialog-controls{display:flex;justify-content:space-between;gap:12px}
 body.gallery-viewer-open{overflow:hidden}
 @media(max-width:1050px){body.forum-site .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:800px){body.forum-site .forum-nav ul{gap:0}body.forum-site .gallery-preview-inner{grid-template-columns:1fr;gap:22px}body.forum-site .gallery-section{scroll-margin-top:80px}}
+@media(max-width:800px){body.forum-site .cityu-header{position:relative;top:auto}body.forum-site .forum-nav ul{gap:0}body.forum-site .gallery-preview-inner{grid-template-columns:1fr;gap:22px}body.forum-site .gallery-section{scroll-margin-top:80px}}
 @media(max-width:560px){body.forum-site .gallery-grid{grid-template-columns:1fr;gap:20px}body.forum-site .gallery-jump{justify-content:flex-start;gap:8px}body.forum-site .gallery-jump a{font-size:.9375rem;padding:8px 12px}body.forum-site .gallery-section-heading h2{font-size:1.375rem}body.forum-site .gallery-dialog{padding:12px}body.forum-site .gallery-dialog figure img{height:55dvh}}
 @media(prefers-reduced-motion:reduce){body.forum-site .gallery-page *{scroll-behavior:auto}}
