@@ -19,6 +19,7 @@ body.forum-site .gallery-section-heading{margin-bottom:24px}
 body.forum-site .gallery-section-heading h2{margin:0 0 8px;font-size:1.625rem}
 body.forum-site .gallery-section-heading p{font-size:1rem;margin:0;color:var(--forum-muted)}
 body.forum-site .gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(min-width:1051px){body.forum-site #opening .gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 body.forum-site .gallery-preview{background:#f2f7f8;border-top:1px solid var(--forum-line)}
 body.forum-site .gallery-preview-inner{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:center}
 body.forum-site .gallery-preview img{display:block;width:100%;height:auto;border-radius:4px}
